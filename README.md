@@ -67,7 +67,7 @@ Solution areas within my cloud architecture practice. Public reference implement
 
 **Cloud Administration — Higher Technical Degree**  
 Instituto Profesional Providencia (IPP), Chile  
-Graduated with Distinction · January 2026
+Graduated with Distinction · January 7, 2026
 
 ## Complementary Credentials
 

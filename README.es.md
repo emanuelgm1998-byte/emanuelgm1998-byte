@@ -67,7 +67,7 @@ Poseo certificaciones profesionales de AWS y CompTIA, un Técnico de Nivel Super
 
 **Administración Cloud — Técnico de Nivel Superior**  
 Instituto Profesional Providencia (IPP), Chile  
-Titulado con Distinción · Enero 2026
+Titulado con Distinción · 7 de enero de 2026
 
 ## Credenciales Complementarias
 

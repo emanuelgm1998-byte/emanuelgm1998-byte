@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Emanuel González — Arquitectura de Soluciones AWS, Seguridad Cloud y DevSecOps" width="100%">
+  <img src="assets/banner.png" alt="Emanuel González — Arquitectura de Soluciones AWS, Seguridad Cloud y DevSecOps" width="100%">
 </p>
 
 <h1 align="center">Emanuel González</h1>

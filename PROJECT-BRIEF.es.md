@@ -2,18 +2,20 @@
 
 [English](PROJECT-BRIEF.md) · [Elegir una solución](SOLUTIONS.es.md)
 
-Copia estos campos en tu consulta. Bastan respuestas breves; escribe «por definir» cuando corresponda. Envía la ficha por [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/), no mediante un issue público con información privada del negocio. Este documento no envía un formulario ni crea un contrato.
+Completa lo que sepas; puedes dejar campos «por definir». Copia la plantilla y envía tu consulta por [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/).
 
-| Campo | Tu respuesta |
-| --- | --- |
-| Problema de negocio | ¿Qué resulta difícil o costoso actualmente? |
-| Flujo prioritario | Una entrada, el resultado deseado y quién lo utiliza. |
-| Entorno actual | Aplicaciones, presencia cloud e infraestructura relevante. Usa descripciones generales. |
-| Proyecto de interés | Nombre del repositorio o «necesito ayuda para elegir». |
-| Servicio esperado | Revisión de arquitectura, piloto, implementación o transferencia. |
-| Criterios de éxito | Resultado observable y persona responsable de aceptarlo. |
-| Restricciones | Residencia de datos, límites de integración, políticas y plazo objetivo. |
-| Alcance comercial | Rango presupuestario si existe; expectativas de licencia y soporte. |
+```text
+Problema de negocio:
+Flujo prioritario (entrada → resultado → quién lo utiliza):
+Entorno actual (descripción general):
+Proyecto de interés (o «ayuda para elegir»):
+Servicio esperado (revisión / piloto / implementación / transferencia):
+Criterios de éxito y responsable de aceptación:
+Restricciones y plazo objetivo:
+Presupuesto orientativo, licencia y soporte (si están definidos):
+```
+
+Si es tu primera consulta, basta con completar problema, entorno y resultado esperado. Los demás campos ayudan a precisar el alcance después.
 
 Ejemplo: «Necesitamos un proceso repetible para desplegar una API en contenedores. El piloto debe demostrar entrega aprobada y rollback en un entorno de pruebas designado. La red existente debe seguir bajo responsabilidad de nuestro equipo de plataforma».
 

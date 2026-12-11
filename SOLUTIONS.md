@@ -2,12 +2,12 @@
 
 [Español](SOLUTIONS.es.md) · [Portfolio](README.md) · [Project brief](PROJECT-BRIEF.md)
 
-Start with the business problem. Each project has a different delivery boundary; an architecture package, an engineering candidate and a local preview are distinct deliverables.
+Choose by the problem you need to solve. An architecture defines what to build; an engineering candidate includes code awaiting acceptance; a preview lets you evaluate a bounded workflow.
 
 | Your priority | Start here | What you can evaluate today |
 | --- | --- | --- |
 | Establish network, identity and audit foundations | [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
-| Standardize software checks and releases | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; hosted delivery and signing need acceptance. |
+| Standardize software checks and releases | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
 | Run your containerized application on AWS | [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
 | Define a tenant-aware serverless product | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Architecture, diagrams and contracts; the application and Terraform resources are not implemented. |
 | Review security findings and response decisions | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Local findings, coverage and remediation simulation; live operations and scanner completion remain. |
@@ -23,8 +23,8 @@ Start with the business problem. Each project has a different delivery boundary;
 
 Combining projects is a separate integration decision. DevSecOps addresses delivery; Container Platform addresses workload runtime; Secure Cloud Foundation addresses the account's regional baseline. Shared IAM, networking and state need explicit ownership. The portfolio does not provide an automatically integrated production suite.
 
-## What to request in a proposal
+## From evaluation to a proposal
 
 An architecture review should identify decisions and implementation work. A pilot should name one measurable workflow and its acceptance evidence. An implementation should specify environment integration, recovery tests and handover. Support, licensing, availability commitments and third-party costs require explicit terms.
 
-[Prepare a project brief](PROJECT-BRIEF.md) or [contact Emanuel Gonzalez Michea](https://www.linkedin.com/in/emanuel-gonzalez-michea/).
+**Next step:** [copy the project brief](PROJECT-BRIEF.md). If you need help choosing, describe the problem, current environment and intended outcome. [Start a conversation on LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/).

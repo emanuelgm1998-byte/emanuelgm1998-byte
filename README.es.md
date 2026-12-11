@@ -31,13 +31,13 @@ Siete proyectos públicos para evaluar arquitectura, automatización e implement
 
 | Solución | Prioridad | Entrega actual |
 | --- | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Base regional AWS | Candidato de infraestructura |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Verificaciones y entrega de software | Candidato de entrega |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Aplicaciones privadas en ECS Fargate | Candidato de ejecución |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Aislamiento de clientes y contratos de aplicación | Paquete de arquitectura |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Hallazgos, cobertura y respuesta | Edición local de ingeniería |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Escenarios de costo de infraestructura | Versión local de desarrollo |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Ventas con aprobación humana | Preview Sales Kit v0.2 |
+| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md) | Base regional AWS | Candidato de infraestructura |
+| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md) | Verificaciones y entrega de software | Candidato de entrega |
+| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md) | Aplicaciones privadas en ECS Fargate | Candidato de ejecución |
+| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Aislamiento de clientes y contratos de aplicación | Paquete de arquitectura |
+| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Hallazgos, cobertura y respuesta | Edición local de ingeniería |
+| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Escenarios de costo de infraestructura | Versión local de desarrollo |
+| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Ventas con aprobación humana | Sales Kit v0.2 preliminar |
 
 [Compara alcances y requisitos de evaluación](SOLUTIONS.es.md). El estado resume qué se entrega; no certifica preparación para producción. Cada repositorio conserva sus pruebas y limitaciones.
 

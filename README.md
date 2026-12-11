@@ -19,7 +19,7 @@
 
 I specialize in designing secure, scalable and cost-efficient AWS cloud architectures, integrating Infrastructure as Code, DevSecOps practices, cloud-native technologies and intelligent automation.
 
-My approach connects technical architecture with business objectives, prioritizing the five pillars of the AWS Well-Architected Framework: operational excellence, security, reliability, performance efficiency and cost optimization.
+I connect architecture decisions to business objectives across security, reliability, operations, performance, cost and sustainability. Technical trade-offs and acceptance evidence are part of the deliverable.
 
 I hold professional certifications from AWS and CompTIA, a Higher Technical Degree in Cloud Administration graduated with distinction, and complementary technical credentials from The Linux Foundation, Cisco and AWS Educate.
 
@@ -48,20 +48,21 @@ I hold professional certifications from AWS and CompTIA, a Higher Technical Degr
 | <img src="assets/icons/cloud-native.svg" width="18" alt=""> **Cloud Native** | Docker · Kubernetes · Amazon EKS · Amazon ECS · KEDA · GitOps · OpenTelemetry |
 | <img src="assets/icons/automation.svg" width="18" alt=""> **Automation** | Python · PowerShell · Bash · Node.js · n8n · AI-powered automation |
 
-## Featured Cloud Solutions
+## AWS solution portfolio
 
-Solution areas within my cloud architecture practice. Public reference implementations are being prepared for release; each entry will link to a functional repository once it is published.
+Seven public projects for architecture, automation and implementation evaluation. Each repository documents its current scope, evidence and remaining work.
 
-| Solution | Description |
-|:--|:--|
-| **AWS Secure Foundation** | Multi-account foundations with identity, guardrails, centralized logging and network segmentation. |
-| **AWS Serverless Application Architecture** | Event-driven APIs and workloads built on Lambda, API Gateway, DynamoDB and messaging services. |
-| **AWS Container Platform** | Amazon EKS and Amazon ECS platforms with GitOps delivery, autoscaling and observability. |
-| **DevSecOps Pipeline** | CI/CD with GitHub Actions, policy-as-code, SBOM generation and signed artifacts. |
-| **Cloud Security and CSPM** | IAM hardening, Zero Trust patterns, posture management and continuous compliance. |
-| **AWS Disaster Recovery** | Resilience strategies across backup and restore, pilot light and multi-region failover. |
-| **Cloud Cost Optimization** | Cost visibility, rightsizing, storage lifecycle policies and commitment planning. |
-| **Intelligent Infrastructure Automation** | Python, PowerShell and n8n workflows for provisioning and day-two operations. |
+| Solution | Deliverable | Status |
+| --- | --- | --- |
+| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Network segmentation, state ownership and optional audit controls | Terraform implementation; open security findings and live acceptance |
+| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, reusable checks and reviewed release workflows | Locally validated candidate; hosted delivery and signing await acceptance |
+| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Four Terraform stacks, service configuration and immutable release inputs | Engineering candidate; six recorded policy findings and live acceptance remain |
+| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Architecture, fourteen diagrams, stack contracts and local schema validation | Architecture package; application and Terraform resources are not implemented |
+| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Local findings intelligence, coverage views, remediation simulation and Terraform | Local engineering edition; live sources, scanners and AWS acceptance remain |
+| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Local inspection, declared-dimension estimates, ROI and isolated HCL proposals | Local development build; complete catalogs and cloud integrations remain |
+| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Published Sales Kit preview with local CRM, durable review and simulated delivery | Published v0.2 preview; expanded five-kit platform is under local development |
+
+Projects can be evaluated independently. Combining them requires agreed interfaces and resource ownership; this portfolio is not a pre-integrated production suite.
 
 ## Education
 
@@ -133,11 +134,19 @@ ISC2 Candidate reflects candidacy status and is not an ISC2 certification.
 - Continuous compliance and software supply chain integrity
 - Operational excellence with cost awareness
 
-## Engagement
+## Discuss your next project
 
-Available for AWS architecture, cloud security and DevSecOps consulting engagements, including architecture reviews, secure cloud foundations, infrastructure automation and CI/CD hardening.
+I can help assess an AWS architecture, define an infrastructure foundation, standardize software delivery or design automation with explicit controls.
 
-To discuss a project, reach out through [GitHub](https://github.com/emanuelgm1998-byte).
+| Stage | Deliverable to agree |
+| --- | --- |
+| Discovery | Business problem, current environment, constraints and success criteria |
+| Design | Architecture, decisions, scope and prioritized backlog |
+| Pilot | Bounded scenario, tests and acceptance evidence |
+| Handover | Documentation, ownership and operational next steps |
+
+[Start a conversation on LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) with your business problem, current environment and intended outcome. Licensing, implementation, support, timeline and budget depend on the agreed scope; repository publication includes no SLA or implicit pricing.
+
 
 ---
 

@@ -23,6 +23,26 @@ I connect architecture decisions to business objectives across security, reliabi
 
 I hold professional certifications from AWS and CompTIA, a Higher Technical Degree in Cloud Administration graduated with distinction, and complementary technical credentials from The Linux Foundation, Cisco and AWS Educate.
 
+[Choose a solution](SOLUTIONS.md) · [Define your project](PROJECT-BRIEF.md) · [Contact](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
+
+## AWS solution portfolio
+
+Seven public projects for architecture, automation and implementation evaluation. Each repository documents its current scope, evidence and remaining work.
+
+| Solution | Priority | Current delivery |
+| --- | --- | --- |
+| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Establish a regional AWS baseline | Infrastructure candidate |
+| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Standardize checks and software delivery | Delivery candidate |
+| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Run private ECS Fargate workloads | Runtime candidate |
+| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Define tenancy and application contracts | Architecture package |
+| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Review findings, coverage and response | Local engineering edition |
+| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Evaluate infrastructure cost scenarios | Local development build |
+| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Evaluate sales with human approval | Sales Kit preview v0.2 |
+
+[Compare scope and evaluation requirements](SOLUTIONS.md). Delivery labels describe scope, not production readiness. Each repository retains its checks and limitations.
+
+Projects can be evaluated independently. Combining them requires agreed interfaces and resource ownership; this portfolio is not a pre-integrated production suite.
+
 ## Certifications
 
 <p align="center">
@@ -47,22 +67,6 @@ I hold professional certifications from AWS and CompTIA, a Higher Technical Degr
 | <img src="assets/icons/devsecops.svg" width="18" alt=""> **DevSecOps** | GitHub Actions · CI/CD · Checkov · Trivy · SBOMs · Sigstore · OpenSSF Scorecard |
 | <img src="assets/icons/cloud-native.svg" width="18" alt=""> **Cloud Native** | Docker · Kubernetes · Amazon EKS · Amazon ECS · KEDA · GitOps · OpenTelemetry |
 | <img src="assets/icons/automation.svg" width="18" alt=""> **Automation** | Python · PowerShell · Bash · Node.js · n8n · AI-powered automation |
-
-## AWS solution portfolio
-
-Seven public projects for architecture, automation and implementation evaluation. Each repository documents its current scope, evidence and remaining work.
-
-| Solution | Deliverable | Status |
-| --- | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Network segmentation, state ownership and optional audit controls | Terraform implementation; open security findings and live acceptance |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, reusable checks and reviewed release workflows | Locally validated candidate; hosted delivery and signing await acceptance |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Four Terraform stacks, service configuration and immutable release inputs | Engineering candidate; six recorded policy findings and live acceptance remain |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Architecture, fourteen diagrams, stack contracts and local schema validation | Architecture package; application and Terraform resources are not implemented |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Local findings intelligence, coverage views, remediation simulation and Terraform | Local engineering edition; live sources, scanners and AWS acceptance remain |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Local inspection, declared-dimension estimates, ROI and isolated HCL proposals | Local development build; complete catalogs and cloud integrations remain |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Published Sales Kit preview with local CRM, durable review and simulated delivery | Published v0.2 preview; expanded five-kit platform is under local development |
-
-Projects can be evaluated independently. Combining them requires agreed interfaces and resource ownership; this portfolio is not a pre-integrated production suite.
 
 ## Education
 
@@ -131,7 +135,7 @@ ISC2 Candidate reflects candidacy status and is not an ISC2 certification.
 
 - Security by design and least privilege
 - Infrastructure as code and reproducible environments
-- Continuous compliance and software supply chain integrity
+- Reviewable policy checks and software supply chain integrity
 - Operational excellence with cost awareness
 
 ## Discuss your next project
@@ -144,6 +148,8 @@ I can help assess an AWS architecture, define an infrastructure foundation, stan
 | Design | Architecture, decisions, scope and prioritized backlog |
 | Pilot | Bounded scenario, tests and acceptance evidence |
 | Handover | Documentation, ownership and operational next steps |
+
+Use the [project brief](PROJECT-BRIEF.md) to structure your enquiry.
 
 [Start a conversation on LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/) with your business problem, current environment and intended outcome. Licensing, implementation, support, timeline and budget depend on the agreed scope; repository publication includes no SLA or implicit pricing.
 

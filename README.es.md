@@ -13,6 +13,12 @@
   <a href="README.md">English</a> · Chile · Remoto
 </p>
 
+<p align="center">
+  <a href="https://emanuelgm1998-byte.github.io/"><strong>Portafolio en vivo →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io/blob/main/README.es.md">Análisis completo de GitHub</a>
+</p>
+
 ---
 
 ## Perfil
@@ -27,17 +33,19 @@ Poseo certificaciones profesionales de AWS y CompTIA, un Técnico de Nivel Super
 
 ## Portafolio de soluciones AWS
 
-Siete proyectos públicos para evaluar arquitectura, automatización e implementación. Cada repositorio documenta su alcance actual, evidencia y trabajo pendiente.
+Siete proyectos para evaluar arquitectura, automatización e implementación: cuatro repositorios públicos y tres demos privadas disponibles bajo solicitud. Cada repositorio documenta su alcance actual, evidencia y trabajo pendiente.
 
-| Solución | Prioridad | Entrega actual |
-| --- | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md) | Base regional AWS | Candidato de infraestructura |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md) | Verificaciones y entrega de software | Candidato de entrega |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md) | Aplicaciones privadas en ECS Fargate | Candidato de ejecución |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Aislamiento de clientes y contratos de aplicación | Paquete de arquitectura |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Hallazgos, cobertura y respuesta | Edición local de ingeniería |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Escenarios de costo de infraestructura | Versión local de desarrollo |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Ventas con aprobación humana | Sales Kit v0.2 preliminar |
+| Solución | Visibilidad | Prioridad | Entrega actual |
+| --- | --- | --- | --- |
+| Secure Cloud Foundation | Privado | Base regional AWS | Candidato de infraestructura |
+| DevSecOps Platform | Privado | Verificaciones y entrega de software | Candidato de entrega |
+| Container Platform | Privado | Aplicaciones privadas en ECS Fargate | Candidato de ejecución |
+| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Público | Aislamiento de clientes y contratos de aplicación | Paquete de arquitectura |
+| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Público | Hallazgos, cobertura y respuesta | Edición local de ingeniería |
+| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Público | Escenarios de costo de infraestructura | Versión local de desarrollo |
+| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Público | Ventas con aprobación humana | Sales Kit v0.2 preliminar |
+
+Los repositorios privados se comparten como demos guiadas bajo solicitud. El [portafolio en vivo](https://emanuelgm1998-byte.github.io/#portafolio) presenta los siete proyectos con su estado de entrega actual.
 
 [Compara alcances y requisitos de evaluación](SOLUTIONS.es.md). El estado resume qué se entrega; no certifica preparación para producción. Cada repositorio conserva sus pruebas y limitaciones.
 

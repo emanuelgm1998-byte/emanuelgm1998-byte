@@ -13,6 +13,12 @@
   <a href="README.es.md">Español</a> · Chile · Remote
 </p>
 
+<p align="center">
+  <a href="https://emanuelgm1998-byte.github.io/"><strong>Live portfolio site →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io#readme">Full GitHub analysis</a>
+</p>
+
 ---
 
 ## Profile
@@ -27,17 +33,19 @@ I hold professional certifications from AWS and CompTIA, a Higher Technical Degr
 
 ## AWS solution portfolio
 
-Seven public projects for architecture, automation and implementation evaluation. Each repository documents its current scope, evidence and remaining work.
+Seven projects for architecture, automation and implementation evaluation: four public repositories and three private demos available on request. Each repository documents its current scope, evidence and remaining work.
 
-| Solution | Priority | Current delivery |
-| --- | --- | --- |
-| [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Establish a regional AWS baseline | Infrastructure candidate |
-| [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Standardize checks and software delivery | Delivery candidate |
-| [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Run private ECS Fargate workloads | Runtime candidate |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Define tenancy and application contracts | Architecture package |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Review findings, coverage and response | Local engineering edition |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Evaluate infrastructure cost scenarios | Local development build |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Evaluate sales with human approval | Sales Kit preview v0.2 |
+| Solution | Visibility | Priority | Current delivery |
+| --- | --- | --- | --- |
+| Secure Cloud Foundation | Private | Establish a regional AWS baseline | Infrastructure candidate |
+| DevSecOps Platform | Private | Standardize checks and software delivery | Delivery candidate |
+| Container Platform | Private | Run private ECS Fargate workloads | Runtime candidate |
+| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Public | Define tenancy and application contracts | Architecture package |
+| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Public | Review findings, coverage and response | Local engineering edition |
+| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Public | Evaluate infrastructure cost scenarios | Local development build |
+| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation) | Public | Evaluate sales with human approval | Sales Kit preview v0.2 |
+
+Private repositories are shared as guided demos on request. The [live portfolio](https://emanuelgm1998-byte.github.io/#portafolio) presents all seven projects with their current delivery status.
 
 [Compare scope and evaluation requirements](SOLUTIONS.md). Delivery labels describe scope, not production readiness. Each repository retains its checks and limitations.
 

@@ -2,7 +2,7 @@
 
 [English](PROJECT-BRIEF.md) · [Elegir una solución](SOLUTIONS.es.md)
 
-Completa lo que sepas; puedes dejar campos «por definir». Copia la plantilla y envía tu consulta por [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/).
+Completa los campos que conozcas y envía tu consulta a [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com). Los demás detalles se pueden definir después.
 
 ```text
 Problema de negocio:

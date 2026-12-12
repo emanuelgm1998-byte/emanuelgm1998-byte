@@ -2,54 +2,47 @@
   <img src="assets/banner.png" alt="Emanuel González — Arquitectura de Soluciones AWS, Seguridad Cloud y DevSecOps" width="100%">
 </p>
 
-<h1 align="center">Emanuel González</h1>
+<h1 align="center">Emanuel González Michea</h1>
 
 <p align="center">
-  <strong>Arquitectura de Soluciones AWS · Seguridad Cloud · DevSecOps</strong><br>
-  <em>Diseñando soluciones cloud seguras, escalables y orientadas al negocio.</em>
+  <strong>Consultor independiente en Griffin AWS</strong><br>
+  Arquitectura de soluciones AWS · Seguridad cloud · DevSecOps<br>
+  Chile · Remoto · <a href="README.md">English</a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · Chile · Remoto
+  <a href="https://emanuelgm1998-byte.github.io/"><strong>Griffin AWS</strong></a> &nbsp;·&nbsp;
+  <a href="https://emanuelgm1998-byte.github.io/#repositories">Ver los 9 repositorios</a> &nbsp;·&nbsp;
+  <a href="mailto:emanuelgm1998@gmail.com">Consultar por un proyecto</a>
 </p>
 
-<p align="center">
-  <a href="https://emanuelgm1998-byte.github.io/"><strong>Portafolio en vivo →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io/blob/main/README.es.md">Análisis completo de GitHub</a>
-</p>
+## Cómo ayudo a los equipos de ingeniería
 
----
+Te ayudo a decidir qué construir en AWS, estimar cuánto costará y desplegar cambios de forma segura. Trabajas directamente conmigo desde la primera revisión de arquitectura hasta la entrega.
 
-## Perfil
+| Tu pregunta | Qué te entrego |
+| --- | --- |
+| ¿Qué arquitectura se ajusta a nuestra aplicación y presupuesto? | Un diagrama, una comparación de alternativas y una estimación de costos con los supuestos de uso. |
+| ¿Qué riesgos de seguridad conviene resolver primero? | Una revisión de permisos y configuraciones por prioridad, con una prueba para verificar cada corrección. |
+| ¿Cómo reducimos el riesgo de los despliegues? | Controles automáticos y un procedimiento de reversión que tu equipo puede poner a prueba. |
 
-Me especializo en el diseño de arquitecturas cloud AWS seguras, escalables y eficientes en costos, integrando Infraestructura como Código, prácticas DevSecOps, tecnologías cloud-native y automatización inteligente.
+## Serie de arquitectura AWS
 
-Conecto decisiones de arquitectura con objetivos de negocio: seguridad, confiabilidad, operación, rendimiento, costos y sostenibilidad. Documento los compromisos técnicos y la evidencia necesaria para aceptar cada solución.
+Los siete proyectos ilustran decisiones de diseño y procesos de ingeniería. Puedes revisar la documentación de los repositorios públicos y solicitar una presentación guiada de los tres proyectos privados.
 
-Poseo certificaciones profesionales de AWS y CompTIA, un Técnico de Nivel Superior en Administración Cloud titulado con distinción, y credenciales técnicas complementarias de The Linux Foundation, Cisco y AWS Educate.
-
-[Elegir una solución](SOLUTIONS.es.md) · [Definir tu proyecto](PROJECT-BRIEF.es.md) · [Contactar](https://www.linkedin.com/in/emanuel-gonzalez-michea/)
-
-## Portafolio de soluciones AWS
-
-Siete proyectos para evaluar arquitectura, automatización e implementación: cuatro repositorios públicos y tres demos privadas disponibles bajo solicitud. Cada repositorio documenta su alcance actual, evidencia y trabajo pendiente.
-
-| Solución | Visibilidad | Prioridad | Entrega actual |
+| N.º | Proyecto | Acceso | Qué puedes evaluar |
 | --- | --- | --- | --- |
-| Secure Cloud Foundation | Privado | Base regional AWS | Candidato de infraestructura |
-| DevSecOps Platform | Privado | Verificaciones y entrega de software | Candidato de entrega |
-| Container Platform | Privado | Aplicaciones privadas en ECS Fargate | Candidato de ejecución |
-| [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Público | Aislamiento de clientes y contratos de aplicación | Paquete de arquitectura |
-| [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Público | Hallazgos, cobertura y respuesta | Edición local de ingeniería |
-| [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Público | Escenarios de costo de infraestructura | Versión local de desarrollo |
-| [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Público | Ventas con aprobación humana | Sales Kit v0.2 preliminar |
+| 01 | Secure Cloud Foundation | Privado | Segmentación de red, permisos IAM y auditoría con Terraform en una región de AWS. |
+| 02 | DevSecOps Platform | Privado | Validaciones locales y flujos reutilizables de GitHub Actions para entregar software. |
+| 03 | Container Platform | Privado | Configuración de servicios, redes privadas y escalado con Amazon ECS Fargate. |
+| 04 | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Público | Diagramas y contratos de referencia para separar los datos de cada cliente y procesar tareas en segundo plano. |
+| 05 | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Público | Panel propio para priorizar hallazgos de ejemplo y simular respuestas de forma local. |
+| 06 | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Público | Costos estimados y cambios propuestos en Terraform que puedes revisar antes del despliegue. |
+| 07 | [AI Business Automation](https://github.com/emanuelgm1998-byte/aws-ai-business-automation/blob/main/README.es.md) | Público | Simulación local de ventas con plantillas, aprobación humana e historial de decisiones en Sales Kit v0.2. |
 
-Los repositorios privados se comparten como demos guiadas bajo solicitud. El [portafolio en vivo](https://emanuelgm1998-byte.github.io/#portafolio) presenta los siete proyectos con su estado de entrega actual.
+[Comparar alcances y requisitos de validación](SOLUTIONS.es.md) · [Explorar las demostraciones](https://emanuelgm1998-byte.github.io/#portafolio)
 
-[Compara alcances y requisitos de evaluación](SOLUTIONS.es.md). El estado resume qué se entrega; no certifica preparación para producción. Cada repositorio conserva sus pruebas y limitaciones.
-
-Los proyectos se evalúan de forma independiente. La integración entre ellos debe acordar contratos y propiedad de recursos; no se presenta como una suite integrada lista para producción.
+El [repositorio del perfil](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte) y el [código del sitio Griffin AWS](https://github.com/emanuelgm1998-byte/emanuelgm1998-byte.github.io) completan el directorio de nueve repositorios.
 
 ## Certificaciones
 
@@ -65,7 +58,8 @@ Los proyectos se evalúan de forma independiente. La integración entre ellos de
 
 <p align="center"><sub>Haz clic en cualquiera de las insignias para verificar la credencial en Credly.</sub></p>
 
-## Especializaciones
+<details>
+<summary><strong>Especialidades y herramientas</strong></summary>
 
 | Área | Competencias |
 |:--|:--|
@@ -76,15 +70,15 @@ Los proyectos se evalúan de forma independiente. La integración entre ellos de
 | <img src="assets/icons/cloud-native.svg" width="18" alt=""> **Cloud Native** | Docker · Kubernetes · Amazon EKS · Amazon ECS · KEDA · GitOps · OpenTelemetry |
 | <img src="assets/icons/automation.svg" width="18" alt=""> **Automatización** | Python · PowerShell · Bash · Node.js · n8n · Automatización con IA |
 
-## Formación Académica
+</details>
 
-**Administración Cloud — Técnico de Nivel Superior**  
-Instituto Profesional Providencia (IPP), Chile  
-Titulado con Distinción · 7 de enero de 2026
+## Formación
 
-## Credenciales Complementarias
+**Técnico de Nivel Superior en Administración en la Nube**<br>
+Instituto Profesional Providencia (IPP), Chile<br>
+Titulado con distinción · 7 de enero de 2026
 
-Las certificaciones profesionales, los cursos completados y la condición de candidato se presentan por separado para mantener clara su naturaleza. Los cursos y las insignias de formación no son certificaciones profesionales.
+### Formación complementaria y afiliaciones
 
 <details>
 <summary><strong>The Linux Foundation</strong> — 14 cursos completados</summary>
@@ -139,27 +133,10 @@ ISC2 Candidate refleja la condición de candidato y no constituye una certificac
 
 </details>
 
-## Trabajemos en tu próximo proyecto
+## Hablemos de tu proyecto
 
-Puedo ayudar a evaluar una arquitectura AWS, definir una base de infraestructura, estandarizar entregas o diseñar una automatización con controles explícitos.
-
-| Etapa | Entregable a acordar |
-| --- | --- |
-| Diagnóstico | Problema, entorno actual, restricciones y criterios de éxito |
-| Diseño | Arquitectura, decisiones, alcance y backlog priorizado |
-| Piloto | Escenario acotado, pruebas y evidencia de aceptación |
-| Transferencia | Documentación, responsables y siguientes pasos operativos |
-
-Puedes usar la [ficha de proyecto](PROJECT-BRIEF.es.md) para organizar la consulta.
-
-[Conversemos por LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/). Indica qué necesitas resolver, tu entorno actual y el resultado esperado. Licencia, implementación, soporte, plazo y presupuesto se definen según el alcance; no hay SLA ni precios implícitos en los repositorios.
-
+Escríbeme a **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** con una descripción de tu entorno, el problema y el resultado que buscas. Si ya tienes un proyecto en mente, puedes usar la [ficha de proyecto](PROJECT-BRIEF.es.md) para preparar la conversación.
 
 ---
 
-<p align="center">
-  <a href="https://github.com/emanuelgm1998-byte">GitHub</a> ·
-  <a href="https://www.credly.com/badges/c7b45e88-75bf-41cf-9637-da95e00c4543">Credencial AWS</a> ·
-  <a href="https://www.credly.com/badges/896d0fff-96f8-4eb8-8428-bc3d9430b7ce">Credencial CompTIA</a> ·
-  <a href="README.md">English</a>
-</p>
+<p align="center">EGM</p>

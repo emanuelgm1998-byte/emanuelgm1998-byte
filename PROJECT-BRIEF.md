@@ -2,7 +2,7 @@
 
 [Español](PROJECT-BRIEF.es.md) · [Choose a solution](SOLUTIONS.md)
 
-Complete what you know; leave other fields “to be defined”. Copy the template and send your enquiry through [LinkedIn](https://www.linkedin.com/in/emanuel-gonzalez-michea/).
+Fill in the fields you know and email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com). We can work out the remaining details together.
 
 ```text
 Business problem:

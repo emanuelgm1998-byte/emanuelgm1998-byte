@@ -28,13 +28,13 @@ I help teams decide what to build on AWS, estimate what it will cost and make ch
 
 ## AWS Architecture Series
 
-The seven projects below illustrate individual design decisions and engineering workflows. The public repositories include documentation you can review independently. I offer guided walkthroughs of the three private projects.
+The seven projects below illustrate individual design decisions and engineering workflows. All nine repositories are public. Each project documents its scope and validation status.
 
 | # | Project | Access | What you can evaluate |
 | --- | --- | --- | --- |
-| 01 | Secure Cloud Foundation | Private | Terraform network boundaries, IAM permissions and audit controls for one AWS Region. |
-| 02 | DevSecOps Platform | Private | Local validation and reusable GitHub Actions workflows for software delivery. |
-| 03 | Container Platform | Private | Service definitions, private networking and scaling for Amazon ECS Fargate. |
+| 01 | [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Public | Terraform network boundaries, IAM permissions and audit controls for one AWS Region. |
+| 02 | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Public | Local validation and reusable GitHub Actions workflows for software delivery. |
+| 03 | [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | Public | Service definitions, private networking and scaling for Amazon ECS Fargate. |
 | 04 | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Public | Reference diagrams and contracts for isolating tenant data and processing background jobs. |
 | 05 | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Public | A custom dashboard for prioritizing sample findings and simulating responses locally. |
 | 06 | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Public | Estimated costs and proposed Terraform changes you can inspect before deployment. |
@@ -139,4 +139,4 @@ Email **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** with a descr
 
 ---
 
-<p align="center">EGM</p>
+<p align="left"><strong>Griffin™</strong></p>

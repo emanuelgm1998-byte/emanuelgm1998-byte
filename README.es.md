@@ -28,13 +28,13 @@ Te ayudo a decidir qué construir en AWS, estimar cuánto costará y desplegar c
 
 ## Serie de arquitectura AWS
 
-Los siete proyectos ilustran decisiones de diseño y procesos de ingeniería. Puedes revisar la documentación de los repositorios públicos y solicitar una presentación guiada de los tres proyectos privados.
+Los siete proyectos ilustran decisiones de diseño y procesos de ingeniería. Los nueve repositorios son públicos. Cada proyecto incluye documentación sobre su alcance y validación.
 
 | N.º | Proyecto | Acceso | Qué puedes evaluar |
 | --- | --- | --- | --- |
-| 01 | Secure Cloud Foundation | Privado | Segmentación de red, permisos IAM y auditoría con Terraform en una región de AWS. |
-| 02 | DevSecOps Platform | Privado | Validaciones locales y flujos reutilizables de GitHub Actions para entregar software. |
-| 03 | Container Platform | Privado | Configuración de servicios, redes privadas y escalado con Amazon ECS Fargate. |
+| 01 | [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation/blob/main/README.es.md) | Público | Segmentación de red, permisos IAM y auditoría con Terraform en una región de AWS. |
+| 02 | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform/blob/main/README.es.md) | Público | Validaciones locales y flujos reutilizables de GitHub Actions para entregar software. |
+| 03 | [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform/blob/main/README.es.md) | Público | Configuración de servicios, redes privadas y escalado con Amazon ECS Fargate. |
 | 04 | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform/blob/main/README.es.md) | Público | Diagramas y contratos de referencia para separar los datos de cada cliente y procesar tareas en segundo plano. |
 | 05 | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform/blob/main/README.es.md) | Público | Panel propio para priorizar hallazgos de ejemplo y simular respuestas de forma local. |
 | 06 | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops/blob/main/README.es.md) | Público | Costos estimados y cambios propuestos en Terraform que puedes revisar antes del despliegue. |
@@ -139,4 +139,4 @@ Escríbeme a **[emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com)** con u
 
 ---
 
-<p align="center">EGM</p>
+<p align="left"><strong>Griffin™</strong></p>

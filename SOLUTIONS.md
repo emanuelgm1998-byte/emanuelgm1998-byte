@@ -6,9 +6,9 @@ Choose by the problem you need to solve. An architecture defines what to build; 
 
 | Your priority | Start here | What you can evaluate today |
 | --- | --- | --- |
-| Establish network, identity and audit foundations | Secure Cloud Foundation (private) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
-| Standardize software checks and releases | DevSecOps Platform (private) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
-| Run your containerized application on AWS | Container Platform (private) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
+| Establish network, identity and audit foundations | [Secure Cloud Foundation](https://github.com/emanuelgm1998-byte/aws-secure-cloud-foundation) | Regional Terraform foundation, profiles and local validation; open security findings and live acceptance remain. |
+| Standardize software checks and releases | [DevSecOps Platform](https://github.com/emanuelgm1998-byte/aws-devsecops-platform) | Configuration-driven CLI, local checks and reusable workflows; GitHub Actions execution and signing need acceptance. |
+| Run your containerized application on AWS | [Container Platform](https://github.com/emanuelgm1998-byte/aws-container-platform) | ECS Fargate infrastructure source and service configuration; application onboarding and live deployment require validation. |
 | Define a tenant-aware serverless product | [Serverless SaaS Architecture](https://github.com/emanuelgm1998-byte/aws-serverless-saas-platform) | Architecture, diagrams and contracts; the application and Terraform resources are not implemented. |
 | Review security findings and response decisions | [Cloud Security & CSPM](https://github.com/emanuelgm1998-byte/aws-cloud-security-platform) | Local findings, coverage and remediation simulation; live operations and scanner completion remain. |
 | Assess the cost case for a Terraform change | [Intelligent FinOps](https://github.com/emanuelgm1998-byte/aws-intelligent-finops) | Local analysis, supplied cost assumptions and isolated HCL proposals; complete catalogs and cloud integrations remain. |
@@ -27,4 +27,4 @@ Combining projects is a separate integration decision. DevSecOps addresses deliv
 
 An architecture review should identify decisions and implementation work. A pilot should name one measurable workflow and its acceptance evidence. An implementation should specify environment integration, recovery tests and handover. Support, licensing, availability commitments and third-party costs require explicit terms.
 
-Use the [project brief](PROJECT-BRIEF.md) or email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) for a private walkthrough. Include the problem you need to solve and your intended outcome.
+Use the [project brief](PROJECT-BRIEF.md) or email [emanuelgm1998@gmail.com](mailto:emanuelgm1998@gmail.com) for a guided walkthrough. Include the problem you need to solve and your intended outcome.
